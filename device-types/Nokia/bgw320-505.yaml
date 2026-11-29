@@ -1,7 +1,7 @@
 ---
 manufacturer: Nokia
 model: BGW320-505
-slug: nokia-bgw320-5050
+slug: nokia-bgw320-505
 part_number: BGW320-505
 u_height: 0
 is_full_depth: false
@@ -9,6 +9,7 @@ airflow: passive
 power-ports:
   - name: Power
     type: dc-terminal
+    maximum_draw: 48
 console-ports:
   - name: Phone
     type: rj-11
@@ -16,7 +17,9 @@ console-ports:
     type: usb-a
 interfaces:
   - name: ONT
-    type: 5gbase-t
+    type: 1000base-t
+  - name: SFP
+    type: 10gbase-x-sfpp
   - name: LAN 1
     type: 5gbase-t
   - name: LAN 2
@@ -25,6 +28,5 @@ interfaces:
     type: 1000base-t
   - name: LAN 4
     type: 1000base-t
-module-bays:
-  - name: SFP
-    type: 10gbase-x-sfpp
+  - name: wlan0
+    type: ieee802.11ax
