@@ -1,0 +1,47 @@
+---
+manufacturer: Beelink
+model: SER10 MAX
+slug: beelink-ser10-max
+u_height: 0
+is_full_depth: false
+airflow: mixed
+description: Mini PC with AMD Ryzen AI 9 HX 470, Radeon 890M graphics, and 10GbE LAN.
+comments: |
+  Chassis dimensions: 135 x 135 x 44.7 mm.
+  External 19V / 5.26A (100W) DC power adapter.
+  Dual DDR5-5600 SO-DIMM slots and dual M.2 2280 PCIe 4.0 x4 NVMe SSD slots.
+  Video outputs: 1x HDMI 2.1, 1x DisplayPort 1.4, 1x USB4 (DP 1.4).
+  Audio: 1x front 3.5mm jack, 1x rear 3.5mm jack.
+power-ports:
+  - name: DC IN
+    type: dc-terminal
+    maximum_draw: 100
+    description: 19V 5.26A DC barrel input (100W external power adapter)
+console-ports:
+  - name: Front USB-A
+    type: usb-a
+    description: USB 3.2 Gen 2 Type-A (10Gbps)
+  - name: Front USB-C
+    type: usb-c
+    description: USB 3.2 Gen 2 Type-C (10Gbps data)
+  - name: Rear USB4
+    type: usb-c
+    description: USB4 Type-C (40Gbps, DP 1.4, PD)
+  - name: Rear USB-A 1
+    type: usb-a
+    description: USB 3.2 Gen 2 Type-A (10Gbps)
+  - name: Rear USB-A 2
+    type: usb-a
+    description: USB 2.0 Type-A (480Mbps)
+  - name: Rear USB-A 3
+    type: usb-a
+    description: USB 2.0 Type-A (480Mbps)
+interfaces:
+  - name: eth0
+    label: 10G LAN
+    type: 10gbase-t
+  - name: wlan0
+    label: Wi-Fi 6
+    type: ieee802.11ax
+  - name: Bluetooth
+    type: ieee802.15.1
