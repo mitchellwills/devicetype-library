@@ -1,0 +1,17 @@
+---
+manufacturer: M5Stack
+model: ATOM Lite
+slug: m5stack-atom-lite
+u_height: 0
+is_full_depth: false
+airflow: passive
+description: Compact ESP32-PICO-D4 IoT development kit with 2.4 GHz Wi-Fi 4, Bluetooth, programmable button, and RGB LED.
+power-ports:
+  - name: USB-C
+    type: usb-c
+interfaces:
+  - name: wlan0
+    label: Wi-Fi 4
+    type: ieee802.11n
+  - name: Bluetooth
+    type: ieee802.15.1

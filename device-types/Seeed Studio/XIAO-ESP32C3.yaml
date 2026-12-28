@@ -1,0 +1,17 @@
+---
+manufacturer: Seeed Studio
+model: XIAO ESP32C3
+slug: seeed-studio-xiao-esp32c3
+u_height: 0
+is_full_depth: false
+airflow: passive
+description: Compact RISC-V ESP32-C3 microcontroller board with 2.4 GHz Wi-Fi 4 and Bluetooth 5.0 LE.
+power-ports:
+  - name: USB-C
+    type: usb-c
+interfaces:
+  - name: wlan0
+    label: Wi-Fi 4
+    type: ieee802.11n
+  - name: Bluetooth
+    type: ieee802.15.1
